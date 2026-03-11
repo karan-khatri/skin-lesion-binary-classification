@@ -1,0 +1,18 @@
+# Jupyter Environment
+notebook
+
+# Data Handling and Visualization
+numpy
+pandas
+matplotlib
+seaborn
+
+# Image Processing and Computer Vision
+opencv-python
+
+# Machine Learning and Evaluation
+scikit-learn
+scipy
+
+# Utilities
+tqdm
